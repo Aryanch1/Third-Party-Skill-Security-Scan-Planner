@@ -15,3 +15,5 @@ Install this skill in your skills library and trigger it by name, or with `/thir
 ## License
 
 See LICENSE.txt. This skill is sold for the buyer personal use only and may not be redistributed.
+
+A Claude skill by Aryanmouli Cherupalli.
